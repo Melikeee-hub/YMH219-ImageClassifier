@@ -28,8 +28,8 @@ dosyasını indirip %TEMP%\MLNET klasörüne koyun.
 - Hata yönetimi
 
 ## Ekran görüntüleri
-![Tahmin 1](screenshots/resim1.png)
-![Tahmin 2](screenshots/resim2.png)
+![Tahmin 1](resim1%20(2).png)
+![Tahmin 2](resim2%20(2).png)
 
 ## Bilinen sınırlamalar
 - Yalnızca jpg ve png desteklenir.
